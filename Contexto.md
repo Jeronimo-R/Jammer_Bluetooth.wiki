@@ -1,3 +1,3 @@
-#Problematica
+# Problematica
 
 A lo largo del campus de la UNAL, sede Bogotá existe una prohibición del uso de drones, la cual se puede observar mediante varios carteles a lo largo del campus, pero en la práctica cualquier persona puede operar estos equipos dentro del recinto hasta que su presencia sea detectada. Esto tiene varias implicaciones con respecto a la privacidad y el posible robo de datos de alguna persona externa, y también en la seguridad del personal presente en el campus debido al posible uso indebido de drones.
